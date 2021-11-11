@@ -27,6 +27,8 @@ Steps:
 
 You can use it easily for existing tables.
 
+![simple_table_sample](https://raw.githubusercontent.com/m77so/looker-vis-barchartrace/main/docs/img/simple_table_sample.png)
+
 ### Advanced
 Example:  [Advanced Usage](https://hack.looker.com/explore/bar-chart-race/jh_covid_values_summary?qid=1zSJkvbopvVB6EJy3l4q4l&toggle=vis)
 
@@ -46,6 +48,8 @@ Steps:
   2. Label
   3. Icon URL (optional)
 
+
+
 It is faster and able to use more labels, but you have to create a specific purpose table as follows:
 ```sql
 SELECT
@@ -55,6 +59,9 @@ SELECT
   ROW_NUMBER() OVER(PARTITION BY date ORDER BY value DESC) as rn, --measure
   icon_url --measure
 ```
+
+![advanced_table_sample](https://raw.githubusercontent.com/m77so/looker-vis-barchartrace/main/docs/img/advanced_table_sample.png)
+
 
 ## Future tasks
 - Support base64 encoded images
